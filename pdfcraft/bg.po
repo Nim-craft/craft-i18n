@@ -10720,8 +10720,9 @@ msgstr "Покажи всички"
 msgid "Show all comments"
 msgstr "Покажи всички коментари"
 
+#, fuzzy
 msgid "Show art, trim and bleed boxes"
-msgstr "Показване на полетата за илюстрация, обрязване и навлизане"
+msgstr "Показване на полетата за илюстрация, обрязване и наддаване"
 
 msgid "Show certificate…"
 msgstr "Покажи сертификата…"
